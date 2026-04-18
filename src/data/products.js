@@ -60,34 +60,10 @@ const products = [
     image: "https://images.unsplash.com/photo-1545454675-3531b543be5d",
   },
   {
-    id: 13,
-    name: "Gaming Laptop",
-    price: 89999,
-    image: "https://images.unsplash.com/photo-1593642632678-8c7c06b9e22b",
-  },
-  {
-    id: 14,
-    name: "Gaming Mousepad RGB",
-    price: 1299,
-    image: "https://images.unsplash.com/photo-1616488581738-4a935c9c1bc1",
-  },
-  {
-    id: 15,
-    name: "Mechanical Keyboard TKL",
-    price: 3499,
-    image: "https://images.unsplash.com/photo-1574118372064-2c5ce3b5e2e0",
-  },
-  {
     id: 16,
     name: "Wireless Gaming Mouse",
     price: 2999,
     image: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7",
-  },
-  {
-    id: 17,
-    name: "Gaming Numpad",
-    price: 1199,
-    image: "https://images.unsplash.com/photo-1595225476474-63038da8c4f4",
   },
   {
     id: 18,
@@ -136,12 +112,6 @@ const products = [
     name: "RGB Cabinet",
     price: 6999,
     image: "https://images.unsplash.com/photo-1547082299-de196ea013d6",
-  },
-  {
-    id: 26,
-    name: "Streaming Deck",
-    price: 11999,
-    image: "https://images.unsplash.com/photo-1612195583950-b8fd9eab7cf5",
   },
   {
     id: 27,
